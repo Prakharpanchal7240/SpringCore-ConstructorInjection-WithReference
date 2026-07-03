@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="
+           http://www.springframework.org/schema/beans
+           https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+     <bean id = "doctor" class ="springcore.constructor_inj_with_refrence.Doctor">
+       <constructor-arg value="R.D. Patel"></constructor-arg>
+       <constructor-arg value="Plastic Surgery"></constructor-arg>
+     </bean>
+     
+     <bean id="patient" class="springcore.constructor_inj_with_refrence.Patient">
+       <constructor-arg value="Prakhar"></constructor-arg>
+       <constructor-arg value="23"></constructor-arg>
+       <constructor-arg ref="doctor"></constructor-arg>
+     </bean>
+	
+
+</beans>
